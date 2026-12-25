@@ -16,7 +16,7 @@ Credited as a reporter on five security advisories of [Dokploy](https://github.c
 | [CVE-2026-129989](https://github.com/Dokploy/dokploy/security/advisories/GHSA-98j8-6vjr-c3xw) | Critical | OS command injection through `publishDirectory` in the Nixpacks build |
 | [GHSA-vqmc-jp8m-qx86](https://github.com/Dokploy/dokploy/security/advisories/GHSA-vqmc-jp8m-qx86) | High | Any member streams the deployment logs of every service |
 
-Several of these had more than one reporter; each advisory lists them all.
+Several of these had more than one reporter.
 
 Also: [a path traversal to RCE chain in Google ADK 1.10.0 to 1.21.0](https://github.com/maycuatroi1/google-adk-path-traversal), found independently after the fix had shipped in 1.22.0.
 
