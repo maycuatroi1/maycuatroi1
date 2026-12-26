@@ -29,7 +29,7 @@ Also: [a path traversal to RCE chain in Google ADK 1.10.0 to 1.21.0](https://git
 ## Selected posts (Vietnamese)
 
 - [Tiếng Việt dùng AI "tốn Tokens" hơn tiếng Anh](https://www.omelet.tech/thue-tokenizer-tieng-viet/): how much more Vietnamese costs in tokens, and why
-- [Cuộc ghé thăm của kdevtmpfsi](https://www.omelet.tech/cuoc-ghe-tham-cua-kdevtmpfsi-2/): 56 days on the trail of a crypto miner on a VPS
+- [Cuộc ghé thăm của kdevtmpfsi](https://www.omelet.tech/cuoc-ghe-tham-cua-kdevtmpfsi-2/): getting a crypto miner out of our Docker containers
 - [Outlook sập trên server mạnh hơn](https://www.omelet.tech/outlook-sap-vi-tranh-khoa/): lock contention that gets worse with more cores
 
 ## Contact
